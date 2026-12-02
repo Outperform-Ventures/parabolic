@@ -87,7 +87,7 @@
     "@types/ws": "^8.18.1",
     "@vitejs/plugin-react": "^6.1.1",
     "electron": "^44.2.0",
-    "electron-builder": "^26.15.3",
+    "electron-builder": "26.18.0",
     "esbuild": "^0.28.2",
     "ical.js": "^2.2.1",
     "prettier": "^3.9.6",
@@ -95,5 +95,10 @@
     "typescript": "^7.0.2",
     "vite": "^8.2.2"
   },
-  "main": "dist-desktop/main.cjs"
+  "main": "dist-desktop/main.cjs",
+  "pnpm": {
+    "overrides": {
+      "app-builder-lib>tar": "^8.0.5"
+    }
+  }
 }
